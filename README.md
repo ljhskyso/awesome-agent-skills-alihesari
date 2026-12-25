@@ -226,6 +226,7 @@ Review any skill before you install it. Skills can run code and read files on yo
 - [internal-comms](https://github.com/anthropics/skills/tree/main/skills/internal-comms) - Writes status reports, leadership updates, and newsletters in set formats.
 - [seo-audit](https://github.com/coreyhaines31/marketingskills/tree/main/skills/seo-audit) - Audits a site for technical and on-page SEO issues.
 - [writing-guidelines](https://github.com/vercel-labs/agent-skills/tree/main/skills/writing-guidelines) - Reviews docs and prose against Vercel's writing guidelines.
+- [leadsets/leadsets-skills](https://github.com/leadsets/leadsets-skills) - GTM skills for Claude, ChatGPT and Cursor: build B2B prospect lists, enrich and verify contacts, research accounts and keep CRM records clean.
 
 ## Tools
 
